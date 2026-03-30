@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-cream: 43 67% 98%;
+  --color-card: 0 0% 100%;
+  --color-line: 33 22% 90%;
+  --color-ink: 0 0% 18%;
+  --color-sage: 162 43% 46%;
+  --color-terracotta: 8 100% 67%;
+  --color-lavender: 238 37% 73%;
+  --color-shadow: 22 22% 40%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Quicksand", "Inter", "Nunito", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-weight: 500;
+  color: hsl(var(--color-ink));
+  background:
+    radial-gradient(circle at 8% 8%, hsl(var(--color-lavender) / 0.14), transparent 32%),
+    radial-gradient(circle at 92% 9%, hsl(var(--color-terracotta) / 0.15), transparent 36%),
+    radial-gradient(circle at 15% 84%, hsl(var(--color-sage) / 0.16), transparent 38%),
+    hsl(var(--color-cream));
+}
+
+#root {
+  min-height: 100vh;
+}
